@@ -20,10 +20,10 @@ The account details are in [docs/accounts-and-keys.md](docs/accounts-and-keys.md
 
 ### Using VS Code and GitHub Copilot instead
 
-The kit works the same way in Copilot's chat. Do steps 2 and 3 above, then:
+The kit works the same way in Copilot's chat. Do step 2 above (Git for Windows), then:
 
 1. **Install VS Code** from **code.visualstudio.com** and sign in to GitHub Copilot (the Accounts icon, bottom left).
-2. **File → Open Folder** and pick `Documents\audit-kit`. If it asks whether you trust the folder, click **Yes**.
+2. **Get the kit:** press **Ctrl+Shift+P**, type **Git: Clone**, paste `https://github.com/petemazzella/social-audit-kit.git`, choose your `Documents` folder, then click **Open**. If it asks whether you trust the folder, click **Yes**. (Cloning instead of downloading the ZIP means you can get updates later: click **Sync** at the bottom left.)
 3. **Open the chat** (the Copilot icon at the top, or Ctrl+Alt+I). Under the message box, set the mode to **Agent** and pick a **Claude** model. Claude Sonnet is fine for running audits. Switch to Claude Opus for writing the report if your plan has it.
 4. **Type `/setup`** and press Enter. When Copilot asks to run a command, click **Allow** (or **Continue**).
 

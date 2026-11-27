@@ -25,7 +25,7 @@ Mac: `brew install node ffmpeg yt-dlp`.
 
 Then `npm install -g @infisical/cli` and, in the kit folder, `npm install`.
 
-If a tool still isn't found right after installing on Windows, the app's PATH is stale. Use the full path (`"%ProgramFiles%\nodejs\npm.cmd"`, `"%APPDATA%\npm\infisical.cmd"`, `%LOCALAPPDATA%\Microsoft\WinGet\Links\...`), or ask the user to quit and reopen the Claude app, then type `/setup` again. Node 24+ is required: `node:sqlite` and running `.ts` files directly depend on it.
+If a tool still isn't found right after installing on Windows, the app's PATH is stale. Use the full path (`"%ProgramFiles%\nodejs\npm.cmd"`, `"%APPDATA%\npm\infisical.cmd"`, `%LOCALAPPDATA%\Microsoft\WinGet\Links\...`), or ask the user to quit and reopen the app (Claude, or VS Code), then type `/setup` again. Node 24+ is required: `node:sqlite` and running `.ts` files directly depend on it.
 
 ## 2. Their name for the report byline
 
@@ -55,4 +55,4 @@ Optional: rename the site. In `site/wrangler.jsonc`, `"name"` becomes part of th
 
 ## 5. Check everything
 
-Run `npm run doctor`. Fix each "FIX" line (the line says how) and re-run until it says **All set**. Then tell them in two or three lines what's ready, and that `/new-audit` starts their first audit. Point them to the sample report: open `examples/bushnell-golf/report/index.html` for them (`start "" "examples\bushnell-golf\report\index.html"` on Windows, `open …` on a Mac).
+Run `npm run doctor`. Fix each "FIX" line (the line says how) and re-run until it says **All set**. Then tell them in two or three lines what's ready, and that `/new-audit` starts their first audit. If `examples/` holds a finished audit, open its `report/index.html` for them as a sample (`start "" "<path>"` on Windows, `open <path>` on a Mac).

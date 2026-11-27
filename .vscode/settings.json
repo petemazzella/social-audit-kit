@@ -1,0 +1,19 @@
+{
+  // Lets Copilot's agent run the kit's routine commands without asking every time.
+  // Anything not listed still asks for approval. `false` entries always ask.
+  "chat.tools.terminal.autoApprove": {
+    "npm run doctor": true,
+    "/^npm run (audit|site:build|site:preview|site:check)\\b/": true,
+    "npm install": true,
+    "/^(node|npm|ffmpeg|yt-dlp|infisical|winget) (--version|-version)$/": true,
+    "infisical login status": true,
+    "npx wrangler whoami": true,
+    "npm run deploy": false,
+    "env": false,
+    "printenv": false,
+    "/^set$/": false,
+    "/Get-ChildItem\\s+Env:/i": false,
+    "/infisical\\s+(secrets\\s+get|export)/": false
+  },
+  "files.exclude": { "node_modules": true }
+}

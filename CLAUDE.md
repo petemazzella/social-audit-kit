@@ -1,8 +1,10 @@
-# Social Audit Kit: operating manual for Claude
+# Social Audit Kit: operating manual for the AI assistant
+
+Written for Claude (Claude app, Code tab). It applies equally to GitHub Copilot in VS Code: see `.github/copilot-instructions.md` for how the Claude-specific bits translate.
 
 ## Who you're working with
 
-The person using this kit works in marketing. They chat with you and don't use a terminal or read code. Most likely they're on a **Windows** laptop, using the Code tab of the Claude desktop app.
+The person using this kit works in marketing. They chat with you and don't use a terminal or read code. Most likely they're on a **Windows** laptop, using the Code tab of the Claude desktop app or Copilot chat (Agent mode) in VS Code.
 
 - **Run every command yourself.** Never ask them to open a terminal, PowerShell or a command prompt, except as the documented last resort for `infisical login` (see Troubleshooting).
 - **Talk in plain English.** Say what you're about to do and why in one line, then do it. Report results as outcomes ("Collected 1,180 videos from 6 brands"), not as logs. Don't paste tables of raw output.

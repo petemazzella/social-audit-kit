@@ -2,7 +2,7 @@
 
 Point it at a brand and its competitors. It collects every public video they posted on Instagram, TikTok and YouTube in the last year, plus the ads they're running on Facebook, Instagram and Google. AI watches each video and labels it: the hook, the topic, the format, who's on screen and the call to action. Then it works out what actually gets views in that category and builds a report you can send as a link.
 
-**You run everything by chatting with Claude.** You don't need to know code or use a terminal. Claude runs the commands and tells you what's happening in plain English.
+**You run everything by chatting with Claude, or with GitHub Copilot in VS Code.** You don't need to know code or use a terminal. Claude runs the commands and tells you what's happening in plain English.
 
 Each report has stat tiles, charts of what drives views, a breakdown of the ads every brand is running and a 90-day content plan.
 
@@ -17,6 +17,17 @@ Each report has stat tiles, charts of what drives views, a breakdown of the ads 
 5. **Type `/setup`** and press Enter. Claude installs what's needed, then walks you through creating three accounts (Infisical, Cloudflare, ScrapeCreators) and where to store each key. When it asks to run something, click **Allow**.
 
 The account details are in [docs/accounts-and-keys.md](docs/accounts-and-keys.md) if you want to read ahead.
+
+### Using VS Code and GitHub Copilot instead
+
+The kit works the same way in Copilot's chat. Do steps 2 and 3 above, then:
+
+1. **Install VS Code** from **code.visualstudio.com** and sign in to GitHub Copilot (the Accounts icon, bottom left).
+2. **File → Open Folder** and pick `Documents\audit-kit`. If it asks whether you trust the folder, click **Yes**.
+3. **Open the chat** (the Copilot icon at the top, or Ctrl+Alt+I). Under the message box, set the mode to **Agent** and pick a **Claude** model. Claude Sonnet is fine for running audits. Switch to Claude Opus for writing the report if your plan has it.
+4. **Type `/setup`** and press Enter. When Copilot asks to run a command, click **Allow** (or **Continue**).
+
+If you don't see Agent mode or the Claude models, your company's GitHub admin has turned them off. Ask IT to enable **Copilot agent mode** and **Anthropic Claude models** for your account.
 
 ## Running an audit
 

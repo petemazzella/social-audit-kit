@@ -1,0 +1,450 @@
+{
+  "client_name": "Client Name",
+  "window": {
+    "from": "2025-11-20",
+    "to": "2026-11-20"
+  },
+  "max_posts_per_account_platform": 250,
+  "budget": {
+    "usd_cap": 15,
+    "scrapecreators_credit_cap": 500
+  },
+  "alternates_rule": {
+    "min_followers": 5000,
+    "min_platforms_failing": 3
+  },
+  "brands": [
+    {
+      "slug": "client",
+      "name": "Client Name",
+      "short_name": "Client",
+      "client": true,
+      "domain": "client.com",
+      "handles": {
+        "instagram": "clienthandle",
+        "tiktok": "clienthandle",
+        "youtube": "ClientHandle"
+      },
+      "meta_pages": [
+        {
+          "id": "000000000"
+        }
+      ]
+    },
+    {
+      "slug": "rival1",
+      "name": "Competitor One",
+      "short_name": "Rival 1",
+      "domain": "rival1.com",
+      "handles": {
+        "instagram": "rival1",
+        "tiktok": "rival1",
+        "youtube": "Rival1"
+      },
+      "meta_pages": [
+        {
+          "id": "000000000"
+        }
+      ]
+    }
+  ],
+  "alternates": [],
+  "transcribe": {
+    "provider": "cloudflare"
+  },
+  "scoring": {
+    "model": "clef-flash",
+    "concurrency": 6,
+    "questions": {
+      "hook_type": {
+        "type": "choice",
+        "title": "Hook",
+        "instructions": "What kind of hook does this short-form video open with in its first 3 seconds (spoken words, on-screen text and the frames)?",
+        "criteria": {
+          "question": {
+            "desc": "Opens by asking the viewer a question",
+            "label": "Question"
+          },
+          "list_promise": {
+            "desc": "Promises a list, reasons or a payoff ('3 reasons...', 'here's how to...', 'watch till the end')",
+            "label": "List / promise"
+          },
+          "topic_intro": {
+            "desc": "A plain statement of what the video is about ('Today we're going to...', 'This is the new...')",
+            "label": "Says what it's about",
+            "short": "Says the topic"
+          },
+          "bold_claim": {
+            "desc": "A bold or contrarian claim",
+            "label": "Bold claim"
+          },
+          "problem": {
+            "desc": "Names the viewer's problem or pain point",
+            "label": "Viewer's problem"
+          },
+          "visual_demo": {
+            "desc": "Shows something visually striking right away",
+            "label": "Visual moment"
+          },
+          "stat_number": {
+            "desc": "Leads with a number or stat",
+            "label": "Number / stat"
+          },
+          "pov_relatable": {
+            "desc": "POV or relatable moment",
+            "label": "POV / relatable"
+          },
+          "star": {
+            "desc": "Features a well-known person (athlete, celebrity, expert)",
+            "label": "Star power"
+          },
+          "humor": {
+            "desc": "A joke, skit or meme",
+            "label": "Humor / skit"
+          },
+          "giveaway": {
+            "desc": "Giveaway or contest",
+            "label": "Giveaway"
+          },
+          "none": {
+            "desc": "No hook at all: logo, slow intro, music over generic footage",
+            "label": "No hook"
+          }
+        }
+      },
+      "topic": {
+        "type": "choice",
+        "title": "Topic",
+        "instructions": "What is this video mainly about? (Rewrite these answers for the category being audited.)",
+        "criteria": {
+          "how_to": {
+            "desc": "Tips, instruction or how-to",
+            "label": "How-to / tips"
+          },
+          "product": {
+            "desc": "Showing a product or service and what it does",
+            "label": "Product / service"
+          },
+          "news": {
+            "desc": "News, announcement or launch",
+            "label": "News / launch"
+          },
+          "event": {
+            "desc": "An event, competition or live moment",
+            "label": "Event"
+          },
+          "people": {
+            "desc": "A person's story, profile or interview",
+            "label": "People / stories"
+          },
+          "behind_scenes": {
+            "desc": "Behind the scenes",
+            "label": "Behind the scenes"
+          },
+          "entertainment": {
+            "desc": "Challenges, trends or pure entertainment",
+            "label": "Entertainment"
+          },
+          "community": {
+            "desc": "Fans, customers or community content",
+            "label": "Community / fans"
+          },
+          "promo": {
+            "desc": "Sale, discount or promotion",
+            "label": "Promo"
+          },
+          "history": {
+            "desc": "History, heritage or nostalgia",
+            "label": "History"
+          }
+        }
+      },
+      "format": {
+        "type": "choice",
+        "title": "Format",
+        "instructions": "What is the video's production format?",
+        "criteria": {
+          "talking_head": {
+            "desc": "A person talking to camera",
+            "label": "Talking head"
+          },
+          "voiceover_broll": {
+            "desc": "Voiceover over b-roll footage",
+            "label": "Voiceover + b-roll",
+            "short": "Voiceover"
+          },
+          "text_only": {
+            "desc": "On-screen text over footage, no voice",
+            "label": "Text on footage"
+          },
+          "skit": {
+            "desc": "Scripted skit or acted scene",
+            "label": "Skit"
+          },
+          "tutorial": {
+            "desc": "Step-by-step tutorial",
+            "label": "Tutorial"
+          },
+          "slideshow": {
+            "desc": "Photo slideshow or still images",
+            "label": "Slideshow"
+          },
+          "highlight": {
+            "desc": "Live-action highlight or clip of a real moment",
+            "label": "Highlight clip"
+          },
+          "polished_ad": {
+            "desc": "Polished commercial-style brand film",
+            "label": "Polished brand film",
+            "short": "Polished film"
+          }
+        }
+      },
+      "on_screen": {
+        "type": "choice",
+        "title": "Who's on screen",
+        "instructions": "Who is the main person on screen?",
+        "criteria": {
+          "staff": {
+            "desc": "Brand staff or spokesperson",
+            "label": "Staff on camera",
+            "short": "Staff"
+          },
+          "star": {
+            "desc": "A well-known athlete, celebrity or expert",
+            "label": "Star / expert"
+          },
+          "creator": {
+            "desc": "A creator or influencer",
+            "label": "Creator on camera",
+            "short": "Creator"
+          },
+          "customer": {
+            "desc": "An everyday customer, fan or member",
+            "label": "Everyday person"
+          },
+          "nobody": {
+            "desc": "No person; product or scenery only",
+            "label": "Nobody on camera",
+            "short": "Nobody",
+            "neutral": true
+          }
+        }
+      },
+      "cta": {
+        "type": "choice",
+        "title": "Call to action",
+        "instructions": "What does the video ask the viewer to do?",
+        "criteria": {
+          "buy": {
+            "desc": "Buy, sign up or visit a link",
+            "label": "Buy / sign up"
+          },
+          "follow": {
+            "desc": "Follow the account",
+            "label": "Ask to follow"
+          },
+          "engage": {
+            "desc": "Comment, share or tag someone",
+            "label": "Ask for a comment",
+            "short": "Ask to comment"
+          },
+          "none": {
+            "desc": "No call to action",
+            "label": "No ask",
+            "neutral": true
+          }
+        }
+      },
+      "brand_first_3s": {
+        "type": "noul",
+        "instructions": "Is the brand, logo or product clearly shown within the first 3 seconds?"
+      },
+      "trend_sound": {
+        "type": "noul",
+        "instructions": "Does the video ride a trend, meme format or trending sound?"
+      },
+      "paid_feel": {
+        "type": "noul",
+        "instructions": "Does this feel like a paid partnership or sponsored creator post?"
+      },
+      "series": {
+        "type": "noul",
+        "instructions": "Is this part of a recurring series or named format?"
+      },
+      "hook_strength": {
+        "type": "score",
+        "title": "Hook strength",
+        "instructions": "How strong is the first 3 seconds at stopping someone from scrolling?",
+        "criteria": [
+          "very weak",
+          "weak",
+          "average",
+          "strong",
+          "very strong"
+        ]
+      },
+      "usefulness": {
+        "type": "score",
+        "title": "Usefulness",
+        "instructions": "How useful or valuable is this video to the people this account is for?",
+        "criteria": [
+          "very weak",
+          "weak",
+          "average",
+          "strong",
+          "very strong"
+        ]
+      },
+      "retention_design": {
+        "type": "score",
+        "title": "Built to keep watching",
+        "instructions": "How much is the edit built to keep people watching (pace, payoff, open loops)?",
+        "criteria": [
+          "very weak",
+          "weak",
+          "average",
+          "strong",
+          "very strong"
+        ]
+      }
+    }
+  },
+  "ads": {
+    "country": "US",
+    "questions": {
+      "style": {
+        "type": "choice",
+        "title": "Ad style",
+        "instructions": "What kind of ad creative is this (look at the frames or image, headline and copy)?",
+        "criteria": {
+          "polished": {
+            "desc": "Polished studio or commercial-style film or render",
+            "label": "Polished film"
+          },
+          "demo": {
+            "desc": "Brand-made demo of the product or service in use",
+            "label": "Brand-made demo"
+          },
+          "creator_ugc": {
+            "desc": "A creator, influencer or customer filmed in a casual, phone-shot or UGC style",
+            "label": "Creator / UGC"
+          },
+          "star": {
+            "desc": "A well-known athlete, celebrity or expert is the focus",
+            "label": "Star / expert"
+          },
+          "static": {
+            "desc": "A static image or packshot with text",
+            "label": "Static image"
+          },
+          "offer_graphic": {
+            "desc": "A sale, price or promo graphic",
+            "label": "Sale graphic"
+          },
+          "lifestyle": {
+            "desc": "Lifestyle, travel or culture scene",
+            "label": "Lifestyle"
+          },
+          "event": {
+            "desc": "Promotes an event, ticket or registration",
+            "label": "Event promo"
+          }
+        }
+      },
+      "message": {
+        "type": "choice",
+        "title": "Message",
+        "instructions": "What is the main message or reason to act?",
+        "criteria": {
+          "features": {
+            "desc": "Features, quality or specs",
+            "label": "Features"
+          },
+          "benefit": {
+            "desc": "What it does for you (results, experience)",
+            "label": "Benefit"
+          },
+          "price_value": {
+            "desc": "Price, discount or value",
+            "label": "Price / value"
+          },
+          "gift": {
+            "desc": "Gifting or holiday",
+            "label": "Gift"
+          },
+          "social_proof": {
+            "desc": "Reviews, experts trust it, best-seller",
+            "label": "Social proof"
+          },
+          "new": {
+            "desc": "Something new: launch, season, event",
+            "label": "New"
+          },
+          "story": {
+            "desc": "An entertaining story or moment",
+            "label": "Story"
+          }
+        }
+      },
+      "person": {
+        "type": "choice",
+        "title": "Person",
+        "instructions": "Who is the main person in the ad?",
+        "criteria": {
+          "nobody": {
+            "desc": "No person; product or scene only",
+            "label": "Nobody"
+          },
+          "creator": {
+            "desc": "A creator or influencer",
+            "label": "Creator"
+          },
+          "star": {
+            "desc": "A well-known athlete, celebrity or expert",
+            "label": "Star / expert"
+          },
+          "staff": {
+            "desc": "Brand staff or spokesperson",
+            "label": "Staff"
+          },
+          "customer": {
+            "desc": "An everyday customer, fan or model",
+            "label": "Everyday person"
+          }
+        }
+      },
+      "offer": {
+        "type": "noul",
+        "instructions": "Does the ad mention a discount, sale, price or limited-time offer?"
+      },
+      "hook_strength": {
+        "type": "score",
+        "instructions": "How strong is the opening at stopping someone from scrolling?",
+        "criteria": [
+          "very weak",
+          "weak",
+          "average",
+          "strong",
+          "very strong"
+        ]
+      }
+    },
+    "creator_values": {
+      "style": [
+        "creator_ugc",
+        "star"
+      ],
+      "person": [
+        "creator",
+        "star"
+      ]
+    }
+  },
+  "report": {
+    "client_color": "#C2410C",
+    "client_text_color": "#C2410C",
+    "scorecard_style": "plain",
+    "cover_alt": ""
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "social-audit-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Social media audits run from a chat with Claude: collect public posts, score them with AI, publish a report.",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "doctor": "node --no-warnings src/doctor.ts",
+    "audit": "infisical run --silent -- node --no-warnings src/main.ts",
+    "site:build": "node site/build.mjs",
+    "site:preview": "node site/serve.mjs",
+    "site:check": "node site/check.mjs",
+    "deploy": "wrangler deploy --config site/wrangler.jsonc"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.1",
+    "wrangler": "4.160.1"
+  }
+}

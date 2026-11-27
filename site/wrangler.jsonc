@@ -1,0 +1,14 @@
+{
+  // The audit website: a static-assets-only Cloudflare Worker. Build first: npm run site:build
+  // "name" becomes part of the free address: https://<name>.<your-subdomain>.workers.dev
+  // To use your own domain later, add: "routes": [{ "pattern": "audits.example.com", "custom_domain": true }]
+  "name": "social-audits",
+  "compatibility_date": "2026-10-14",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

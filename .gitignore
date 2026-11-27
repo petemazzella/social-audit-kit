@@ -1,0 +1,18 @@
+node_modules/
+.cache/
+site/public/
+site/shots/
+.wrangler/
+scratch/
+# audits hold client data: keep them out of git (the template stays)
+audits/*
+!audits/_template/
+# local settings
+kit.json
+.infisical.json
+.env
+*.log
+.DS_Store
+
+# finished client audits stay local (client work + scraped brand images)
+examples/
